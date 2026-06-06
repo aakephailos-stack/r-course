@@ -46,4 +46,9 @@ papers[papers$field == "Psych" , ]
 
 library(tidyverse)
 dat <- read_csv("sharing_data.csv")
-getwd()
+glimpse(dat)
+mean(dat$data_shared)
+mean(dat$data_shared[dat$treated_policy == 0])
+mean(dat$data_shared[dat$treated_policy == 1])
+
+
